@@ -268,6 +268,7 @@ __RAPTOR_MPFR_ATTRIBUTES
 void raptor_fprt_op_clear();
 
 #ifdef RAPTOR_FPRT_ENABLE_SHADOW_RESIDUALS
+extern "C" bool excl_trunc;
 // #define SHADOW_ERR_REL 6.25e-1   //
 // #define SHADOW_ERR_ABS 6.25e-1   // If reference is 0.
 #define SHADOW_ERR_REL 2.5e-4 // 12bit
